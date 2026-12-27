@@ -11,9 +11,9 @@ I keep thinking about the second person. The one who reads about your billion-do
 
 I already see a lot more teams building similar software than I did a few years ago, from sales tools to coding agents. Now imagine what happens when one person can do the work of a whole team.
 
-- **Why would I let you keep those margins?** If you’re making a fortune selling a code review tool, I’d happily ask my AGI to build a competing one and charge half as much. So would the next person.
+- **Why would I let you keep those margins?** If you’re making a fortune selling software, I’d happily ask my AGI to build a competing product and charge half as much. So would the next person.
 
-- **Why would your customer keep paying you?** If your AGI can build and maintain the entire code review tool, why can’t mine do the same, even with all the custom rules and integrations my team needs?
+- **Why would your customer keep paying you?** If your AGI can build and maintain the software you sell, why can’t mine do the same? For example, I could ask mine to build a code review tool with every custom rule and integration my team needs.
 
 - **Can I build my own Two Sigma?** Suppose our AGIs all spot the same underpriced stock. How many of us get to buy it while it’s still cheap?
 
