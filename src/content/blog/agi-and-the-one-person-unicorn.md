@@ -6,7 +6,7 @@ draft: true
 heroImage: "../../assets/agi-one-person-unicorn-hero.png"
 ---
 
-When people talk about artificial general intelligence (AGI), I often hear two predictions. One is that we’ll all lose our jobs. The other is that one person will be able to build a billion-dollar company.
+When people talk about artificial general intelligence (AGI), I often hear two predictions. One is that people will lose their jobs. The other is that one person will be able to build a billion-dollar company.
 
 I keep thinking about the second person.
 
