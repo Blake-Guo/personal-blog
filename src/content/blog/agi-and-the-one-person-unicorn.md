@@ -1,5 +1,5 @@
 ---
-title: "If AGI Can Build Your Unicorn, Why Can’t It Build Mine?"
+title: "Second Thoughts on Popular AGI Predictions"
 description: "What happens to a one-person company when its competitors and customers have the same AGI?"
 pubDate: 2026-12-27
 heroImage: "../../assets/agi-one-person-unicorn-hero.png"
