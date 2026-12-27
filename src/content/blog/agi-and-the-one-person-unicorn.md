@@ -13,7 +13,7 @@ I already see a lot more teams building similar software than I did a few years 
 
 - **Why would I let you keep those margins?** If you’re making a fortune selling a code review tool, I’d happily ask my AGI to build a competing one and charge half as much. So would the next person.
 
-- **Why would your customer keep paying you?** Maybe all my team wants is a heads-up when a code change breaks an existing API. I can ask my AGI to check that on every pull request.
+- **Why would your customer keep paying you?** If your AGI can build and maintain the entire code review tool, why can’t mine do the same, even with all the custom rules and integrations my team needs?
 
 - **Can I build my own Two Sigma?** Suppose our AGIs all spot the same underpriced stock. How many of us get to buy it while it’s still cheap?
 
