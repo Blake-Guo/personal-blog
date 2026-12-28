@@ -9,11 +9,11 @@ When people talk about artificial general intelligence (AGI), I often hear two p
 
 I keep thinking about the second person. The one who reads about your billion-dollar company and thinks, *I have the same AGI. Why can’t I do that too?*
 
-I already see a lot more teams building similar software than I did a few years ago, from sales tools to coding agents. Now imagine what happens when one person can do the work of a whole team.
+I already see a lot more teams building similar products and services than I did a few years ago. Think of sales software, AI assistants, or agents that handle customer support from start to finish. Now imagine one person with an AGI doing the work of a whole team.
 
-- **Why would I let you keep those margins?** If you’re making a fortune selling a code review tool, I’d happily ask my AGI to build a competing one and charge half as much. So would the next person.
+- **Why would I let you keep those margins?** If you’re making a fortune, I’d happily ask my AGI to build a competing business and charge half as much. So would the next person.
 
-- **Why would your customer keep paying you?** Maybe all my team wants is a heads-up when a code change breaks an existing API. I can ask my AGI to check that on every pull request.
+- **Why would your customer keep paying you?** If your AGI can build and run whatever you’re selling, why can’t mine? For example, I could ask my AGI to build and run a code review system with every custom rule and integration my team needs.
 
 - **Can I build my own Two Sigma?** Suppose our AGIs all spot the same underpriced stock. How many of us get to buy it while it’s still cheap?
 
