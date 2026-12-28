@@ -11,8 +11,6 @@ What about the engineers, product managers, and everyone else that person would 
 
 After all, we’re assuming AGI is smarter than any of us, including the person who built the first unicorn. Ideas are generally easy to copy.
 
-But sure, this one idea is so brilliant that nobody else’s AGI could possibly come up with it on its own. Or even copy it.
-
 There already seem to be far more teams building similar products and services than there were a few years ago. Think of sales software, AI assistants, or agents that handle customer support from start to finish.
 
 - **How long can prices stay high?** If the first person is making a fortune, the second might be happy to offer the same thing for half the price. So might the third.
