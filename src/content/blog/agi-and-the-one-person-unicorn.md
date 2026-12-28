@@ -5,7 +5,7 @@ pubDate: 2026-12-27
 heroImage: "../../assets/agi-one-person-unicorn-hero.png"
 ---
 
-Suppose one person can use artificial general intelligence (AGI) to build and run a billion-dollar company without hiring anyone.
+Two predictions often come up in conversations about artificial general intelligence (AGI). One is that people will lose their jobs. The other is that one person will be able to build and run a billion-dollar company without hiring anyone.
 
 What about the engineers, product managers, and everyone else that person would have hired? *Why couldn’t each of them ask the same AGI to build the same thing?*
 
@@ -17,10 +17,10 @@ There already seem to be far more teams building similar products and services t
 
 - **Why would customers keep paying?** If a vendor’s AGI can build and run a product, why can’t the customer’s AGI do the same? For example, an engineering team could ask its AGI to build a code review system with every custom rule and integration the team needs.
 
-- **Could anyone build another Two Sigma?** Suppose several AGIs spot the same underpriced stock. How many of them get to buy it while it’s still cheap?
+- **Why even start with a new idea?** Someone could simply ask their AGI to build another Linear, ServiceNow, or Two Sigma.
 
 - **Could anyone build another Anthropic?** If Anthropic can ask its AGI to build the next Claude, could someone else ask that same AGI to help start the next Anthropic or OpenAI?
 
-Maybe Anthropic trains its AGI to say no to that last request. Fine. Is it also going to decide who gets to build the next Salesforce, ServiceNow, or Two Sigma?
+Maybe Anthropic trains its AGI to say no to that last request. Fine. Is it also going to decide who gets to compete in every other industry?
 
 Probably not. The trouble with the one-person unicorn story is that we assume tomorrow’s costs and today’s prices.
