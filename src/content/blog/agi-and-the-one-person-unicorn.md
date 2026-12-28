@@ -9,7 +9,9 @@ Two predictions often come up in conversations about artificial general intellig
 
 What about the engineers, product managers, and everyone else that person would have hired? *Why couldn’t each of them ask the same AGI to build the same thing?*
 
-After all, we’re assuming AGI is smarter than any of us, including the person who built the first unicorn. Ideas are generally easy to copy. Imagine an idea so brilliant that the same AGI can turn it into a billion-dollar business for one person and draw a blank for everyone else.
+After all, we’re assuming AGI is smarter than any of us, including the person who built the first unicorn. Ideas are generally easy to copy.
+
+But sure, this one idea is so brilliant that nobody else’s AGI could possibly come up with it on its own. Or even copy it.
 
 There already seem to be far more teams building similar products and services than there were a few years ago. Think of sales software, AI assistants, or agents that handle customer support from start to finish.
 
