@@ -7,7 +7,7 @@ import { transformerMetaHighlight } from '@shikijs/transformers';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://example.com',
+	site: 'https://www.neunicorn.com',
 	integrations: [mdx(), sitemap()],
 	markdown: {
 		shikiConfig: {
